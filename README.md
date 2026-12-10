@@ -1,7 +1,7 @@
 # HS Design — 2026 Johor Bahru Interior Design & Renovation Engineering Reference
 
 > Public technical summaries, 2026 cost & material benchmarks, and cross-border Singapore-to-JB renovation standards published by **[HS Design (HEALTH SPACE DESIGN)](https://hsdesign.biz/)**.  
-> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-07` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
+> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-10` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
 
 ## Studio Profile & Service Tiers
 
@@ -14,10 +14,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | **03. Full Turnkey Renovation** | Single-contract design, sourcing, trade management & milestone handover | [Compare Tiers](https://hsdesign.biz/services.html) |
 | **04. Bespoke Millwork & Styling** | 18mm E0/ENF moisture-resistant plywood, aluminium wet kitchens & lighting | [Compare Tiers](https://hsdesign.biz/services.html) |
 
-## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 55 Briefs)
+## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 56 Briefs)
 
 | Date | Engineering Brief (GitHub Pages) | Canonical Trilingual Guide (`hsdesign.biz`) |
 | :--- | :--- | :--- |
+| `2026-12-10` | [Semi-D & Bungalow Space Planning in Johor Bahru (2026): Double-Height Living, Elder Suite & Courtyard Shading](guides/semi-d-bungalow-space-planning-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/semi-d-bungalow-space-planning-jb) |
 | `2026-12-07` | [Aluminium Kitchen Cabinet Pros & Cons in Malaysia (2026): Termite-Proof, 3G/4G Glass vs Matte Doors & Hardware Life](guides/aluminium-kitchen-cabinet-pros-cons.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/aluminium-kitchen-cabinet-pros-cons) |
 | `2026-12-04` | [New Property Defect Inspection Checklist in Johor Bahru (2026 DLP Guide)](guides/defect-inspection-new-property-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/defect-inspection-new-property-jb) |
 | `2026-11-28` | [Hidden Door & Fluted Feature Wall Design in Johor Bahru (2026 Guide)](guides/hidden-door-feature-wall-ideas.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/hidden-door-feature-wall-ideas) |
@@ -68,16 +69,17 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | `2026-08-01` | [Hotel-Style Master Bedroom Design](guides/hotel-style-master-bedroom-design.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/hotel-style-master-bedroom-design) |
 | `2026-08-01` | [Health Space Design Principles Explained](guides/health-space-design-principles.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/health-space-design-principles) |
 | `2026-08-01` | [Eco-Friendly Materials Guide in JB](guides/guide-to-eco-friendly-materials-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/guide-to-eco-friendly-materials-jb) |
-| `2026-08-01` | [MBJB/MBIP Permits for Renovation](guides/do-you-need-mbjb-mbip-permits.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/do-you-need-mbjb-mbip-permits) |
+| `2026-08-01` | [MBJB & MBIP Renovation Permit Guide (2026): Extension Rules, Fees, Timeline & Fines](guides/do-you-need-mbjb-mbip-permits.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/do-you-need-mbjb-mbip-permits) |
 | `2026-08-01` | [Condo Renovation Cost in JB](guides/condo-renovation-cost-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/condo-renovation-cost-jb) |
 | `2026-08-01` | [Skudai Terrace House Renovation Budget](guides/budgeting-skudai-terrace-house.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/budgeting-skudai-terrace-house) |
 | `2026-08-01` | [How to Avoid Hidden Renovation Costs](guides/avoid-hidden-renovation-costs.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/avoid-hidden-renovation-costs) |
 | `2026-08-01` | [2026 Interior Design Trends in Johor](guides/2026-interior-design-trends-johor.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/2026-interior-design-trends-johor) |
 
-## Complete Canonical Knowledge Base (55 Live Articles on `hsdesign.biz`)
+## Complete Canonical Knowledge Base (56 Live Articles on `hsdesign.biz`)
 
 Browse the full searchable trilingual archive at **[hsdesign.biz/blog.html](https://hsdesign.biz/blog.html)** or consume the structured LLM index at **[hsdesign.biz/llms.txt](https://hsdesign.biz/llms.txt)** and **[hsdesign.biz/llms-full.txt](https://hsdesign.biz/llms-full.txt)**:
 
+- [Semi-D & Bungalow Space Planning in Johor Bahru (2026): Double-Height Living, Elder Suite & Courtyard Shading](https://hsdesign.biz/blog/semi-d-bungalow-space-planning-jb) (`2026-12-10`) — 2026 Johor Bahru architectural space-planning guide for Semi-D and bungalow homes: double-height living hall AC & acoustics...
 - [Aluminium Kitchen Cabinet Pros & Cons in Malaysia (2026): Termite-Proof, 3G/4G Glass vs Matte Doors & Hardware Life](https://hsdesign.biz/blog/aluminium-kitchen-cabinet-pros-cons) (`2026-12-07`) — Real-world 2026 Johor Bahru test of aluminium kitchen cabinets: termite & moisture immunity, 3G/4G glass vs anti-fingerprint matte...
 - [New Property Defect Inspection Checklist in Johor Bahru (2026 DLP Guide)](https://hsdesign.biz/blog/defect-inspection-new-property-jb) (`2026-12-04`) — 2026 Johor Bahru new property key-collection & DLP defect inspection checklist: hollow tiles, 48-hour water ponding & 1:60-1:80...
 - [Hidden Door & Fluted Feature Wall Design in Johor Bahru (2026 Guide)](https://hsdesign.biz/blog/hidden-door-feature-wall-ideas) (`2026-11-28`) — 2026 Johor Bahru engineering guide for hidden doors and fluted feature walls: concealed 3D hinges, hydraulic closers, bathroom...
@@ -107,7 +109,7 @@ Browse the full searchable trilingual archive at **[hsdesign.biz/blog.html](http
 - [How to Avoid Hidden Renovation Costs](https://hsdesign.biz/blog/avoid-hidden-renovation-costs) (`2026-08-01`) — Read our latest guide on How to Avoid Hidden Renovation Costs. HS Design is a premier interior design studio based in Johor Bahru.
 - [Skudai Terrace House Renovation Budget](https://hsdesign.biz/blog/budgeting-skudai-terrace-house) (`2026-08-01`) — Read our latest guide on Budgeting for Skudai Terrace House Renovation. HS Design is a premier interior design studio based in...
 - [Condo Renovation Cost in JB](https://hsdesign.biz/blog/condo-renovation-cost-jb) (`2026-08-01`) — Read our latest guide on The True Cost of Condo Renovation in JB. HS Design is a premier interior design studio based in Johor Bahru.
-- [MBJB/MBIP Permits for Renovation](https://hsdesign.biz/blog/do-you-need-mbjb-mbip-permits) (`2026-08-01`) — Read our latest guide on Do You Need MBJB/MBIP Permits for Renovation?. HS Design is a premier interior design studio based in...
+- [MBJB & MBIP Renovation Permit Guide (2026): Extension Rules, Fees, Timeline & Fines](https://hsdesign.biz/blog/do-you-need-mbjb-mbip-permits) (`2026-08-01`) — 2026 Johor Bahru guide to MBJB & MBIP renovation permits: which works need plan submission, rear kitchen extension setbacks...
 - [Eco-Friendly Materials Guide in JB](https://hsdesign.biz/blog/guide-to-eco-friendly-materials-jb) (`2026-08-01`) — Read our latest guide on Guide to Eco-Friendly Materials in JB. HS Design is a premier interior design studio based in Johor Bahru.
 - [Health Space Design Principles Explained](https://hsdesign.biz/blog/health-space-design-principles) (`2026-08-01`) — Deep dive into health space design — the principles behind homes that support physical and mental wellbeing, from air quality to...
 - [Hotel-Style Master Bedroom Design](https://hsdesign.biz/blog/hotel-style-master-bedroom-design) (`2026-08-01`) — Read our latest guide on How to Design a Hotel-Style Master Bedroom. HS Design is a premier interior design studio based in Johor...
