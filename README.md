@@ -1,7 +1,7 @@
 # HS Design — 2026 Johor Bahru Interior Design & Renovation Engineering Reference
 
 > Public technical summaries, 2026 cost & material benchmarks, and cross-border Singapore-to-JB renovation standards published by **[HS Design (HEALTH SPACE DESIGN)](https://hsdesign.biz/)**.  
-> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-10` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
+> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-13` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
 
 ## Studio Profile & Service Tiers
 
@@ -14,10 +14,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | **03. Full Turnkey Renovation** | Single-contract design, sourcing, trade management & milestone handover | [Compare Tiers](https://hsdesign.biz/services.html) |
 | **04. Bespoke Millwork & Styling** | 18mm E0/ENF moisture-resistant plywood, aluminium wet kitchens & lighting | [Compare Tiers](https://hsdesign.biz/services.html) |
 
-## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 56 Briefs)
+## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 57 Briefs)
 
 | Date | Engineering Brief (GitHub Pages) | Canonical Trilingual Guide (`hsdesign.biz`) |
 | :--- | :--- | :--- |
+| `2026-12-13` | [Commercial, Cafe & Retail Fit-Out Guide in Johor Bahru (2026): MBJB Licensing Flow, Exhaust/Grease Traps & Timeline Control](guides/commercial-cafe-retail-fitout-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/commercial-cafe-retail-fitout-jb) |
 | `2026-12-10` | [Semi-D & Bungalow Space Planning in Johor Bahru (2026): Double-Height Living, Elder Suite & Courtyard Shading](guides/semi-d-bungalow-space-planning-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/semi-d-bungalow-space-planning-jb) |
 | `2026-12-07` | [Aluminium Kitchen Cabinet Pros & Cons in Malaysia (2026): Termite-Proof, 3G/4G Glass vs Matte Doors & Hardware Life](guides/aluminium-kitchen-cabinet-pros-cons.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/aluminium-kitchen-cabinet-pros-cons) |
 | `2026-12-04` | [New Property Defect Inspection Checklist in Johor Bahru (2026 DLP Guide)](guides/defect-inspection-new-property-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/defect-inspection-new-property-jb) |
@@ -75,10 +76,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | `2026-08-01` | [How to Avoid Hidden Renovation Costs](guides/avoid-hidden-renovation-costs.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/avoid-hidden-renovation-costs) |
 | `2026-08-01` | [2026 Interior Design Trends in Johor](guides/2026-interior-design-trends-johor.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/2026-interior-design-trends-johor) |
 
-## Complete Canonical Knowledge Base (56 Live Articles on `hsdesign.biz`)
+## Complete Canonical Knowledge Base (57 Live Articles on `hsdesign.biz`)
 
 Browse the full searchable trilingual archive at **[hsdesign.biz/blog.html](https://hsdesign.biz/blog.html)** or consume the structured LLM index at **[hsdesign.biz/llms.txt](https://hsdesign.biz/llms.txt)** and **[hsdesign.biz/llms-full.txt](https://hsdesign.biz/llms-full.txt)**:
 
+- [Commercial, Cafe & Retail Fit-Out Guide in Johor Bahru (2026): MBJB Licensing Flow, Exhaust/Grease Traps & Timeline Control](https://hsdesign.biz/blog/commercial-cafe-retail-fitout-jb) (`2026-12-13`) — 2026 Johor Bahru commercial, cafe, and retail renovation guide: MBJB/MBIP premise & signboard licensing flow, commercial exhaust &...
 - [Semi-D & Bungalow Space Planning in Johor Bahru (2026): Double-Height Living, Elder Suite & Courtyard Shading](https://hsdesign.biz/blog/semi-d-bungalow-space-planning-jb) (`2026-12-10`) — 2026 Johor Bahru architectural space-planning guide for Semi-D and bungalow homes: double-height living hall AC & acoustics...
 - [Aluminium Kitchen Cabinet Pros & Cons in Malaysia (2026): Termite-Proof, 3G/4G Glass vs Matte Doors & Hardware Life](https://hsdesign.biz/blog/aluminium-kitchen-cabinet-pros-cons) (`2026-12-07`) — Real-world 2026 Johor Bahru test of aluminium kitchen cabinets: termite & moisture immunity, 3G/4G glass vs anti-fingerprint matte...
 - [New Property Defect Inspection Checklist in Johor Bahru (2026 DLP Guide)](https://hsdesign.biz/blog/defect-inspection-new-property-jb) (`2026-12-04`) — 2026 Johor Bahru new property key-collection & DLP defect inspection checklist: hollow tiles, 48-hour water ponding & 1:60-1:80...
