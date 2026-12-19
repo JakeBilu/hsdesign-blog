@@ -1,7 +1,7 @@
 # HS Design — 2026 Johor Bahru Interior Design & Renovation Engineering Reference
 
 > Public technical summaries, 2026 cost & material benchmarks, and cross-border Singapore-to-JB renovation standards published by **[HS Design (HEALTH SPACE DESIGN)](https://hsdesign.biz/)**.  
-> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-16` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
+> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-19` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
 
 ## Studio Profile & Service Tiers
 
@@ -14,10 +14,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | **03. Full Turnkey Renovation** | Single-contract design, sourcing, trade management & milestone handover | [Compare Tiers](https://hsdesign.biz/services.html) |
 | **04. Bespoke Millwork & Styling** | 18mm E0/ENF moisture-resistant plywood, aluminium wet kitchens & lighting | [Compare Tiers](https://hsdesign.biz/services.html) |
 
-## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 58 Briefs)
+## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 59 Briefs)
 
 | Date | Engineering Brief (GitHub Pages) | Canonical Trilingual Guide (`hsdesign.biz`) |
 | :--- | :--- | :--- |
+| `2026-12-19` | [Smart Home Pre-Wiring Guide in Johor Bahru (2026): Neutral Wires, Ceiling PoE APs, Motorized Curtain Points & Cost Checklist](guides/smart-home-wiring-renovation-guide.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/smart-home-wiring-renovation-guide) |
 | `2026-12-16` | [SPC Flooring vs Porcelain Tiles in Johor Bahru (2026): Ground-Floor Moisture, Acoustics, Seamless Transitions & Cost Table](guides/vinyl-spc-vs-porcelain-tile-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/vinyl-spc-vs-porcelain-tile-jb) |
 | `2026-12-13` | [Commercial, Cafe & Retail Fit-Out Guide in Johor Bahru (2026): MBJB Licensing Flow, Exhaust/Grease Traps & Timeline Control](guides/commercial-cafe-retail-fitout-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/commercial-cafe-retail-fitout-jb) |
 | `2026-12-10` | [Semi-D & Bungalow Space Planning in Johor Bahru (2026): Double-Height Living, Elder Suite & Courtyard Shading](guides/semi-d-bungalow-space-planning-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/semi-d-bungalow-space-planning-jb) |
@@ -77,10 +78,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | `2026-08-01` | [How to Avoid Hidden Renovation Costs](guides/avoid-hidden-renovation-costs.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/avoid-hidden-renovation-costs) |
 | `2026-08-01` | [2026 Interior Design Trends in Johor](guides/2026-interior-design-trends-johor.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/2026-interior-design-trends-johor) |
 
-## Complete Canonical Knowledge Base (58 Live Articles on `hsdesign.biz`)
+## Complete Canonical Knowledge Base (59 Live Articles on `hsdesign.biz`)
 
 Browse the full searchable trilingual archive at **[hsdesign.biz/blog.html](https://hsdesign.biz/blog.html)** or consume the structured LLM index at **[hsdesign.biz/llms.txt](https://hsdesign.biz/llms.txt)** and **[hsdesign.biz/llms-full.txt](https://hsdesign.biz/llms-full.txt)**:
 
+- [Smart Home Pre-Wiring Guide in Johor Bahru (2026): Neutral Wires, Ceiling PoE APs, Motorized Curtain Points & Cost Checklist](https://hsdesign.biz/blog/smart-home-wiring-renovation-guide) (`2026-12-19`) — 2026 Johor Bahru smart home M&E pre-wiring blueprint before plaster ceiling closure: neutral wires at every switch, Cat6A ceiling...
 - [SPC Flooring vs Porcelain Tiles in Johor Bahru (2026): Ground-Floor Moisture, Acoustics, Seamless Transitions & Cost Table](https://hsdesign.biz/blog/vinyl-spc-vs-porcelain-tile-jb) (`2026-12-16`) — 2026 Johor Bahru flooring comparison guide: SPC click-lock flooring vs porcelain tiles for ground-floor terrace houses and RTS...
 - [Commercial, Cafe & Retail Fit-Out Guide in Johor Bahru (2026): MBJB Licensing Flow, Exhaust/Grease Traps & Timeline Control](https://hsdesign.biz/blog/commercial-cafe-retail-fitout-jb) (`2026-12-13`) — 2026 Johor Bahru commercial, cafe, and retail renovation guide: MBJB/MBIP premise & signboard licensing flow, commercial exhaust &...
 - [Semi-D & Bungalow Space Planning in Johor Bahru (2026): Double-Height Living, Elder Suite & Courtyard Shading](https://hsdesign.biz/blog/semi-d-bungalow-space-planning-jb) (`2026-12-10`) — 2026 Johor Bahru architectural space-planning guide for Semi-D and bungalow homes: double-height living hall AC & acoustics...
