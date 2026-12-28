@@ -1,7 +1,7 @@
 # HS Design — 2026 Johor Bahru Interior Design & Renovation Engineering Reference
 
 > Public technical summaries, 2026 cost & material benchmarks, and cross-border Singapore-to-JB renovation standards published by **[HS Design](https://hsdesign.biz/)**.  
-> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-25` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
+> **Crawlable Web Edition**: [https://jakebilu.github.io/hsdesign-blog/](https://jakebilu.github.io/hsdesign-blog/) · **Last Synced**: `2026-12-28` · **Verified Entity**: `CIDB Grade G2 (0120261123-JH180551 · B04/CE21/M15)` · `SSM 202603001610 (PG0581660-U)` · `JIDA Member 2024` · **Studio**: Taman Johor Jaya, 81100 Johor Bahru, Johor, Malaysia.
 
 ## Studio Profile & Service Tiers
 
@@ -14,10 +14,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | **03. Full Turnkey Renovation** | Single-contract design, sourcing, trade management & milestone handover | [Compare Tiers](https://hsdesign.biz/services.html) |
 | **04. Bespoke Millwork & Styling** | 18mm E0/ENF moisture-resistant plywood, aluminium wet kitchens & lighting | [Compare Tiers](https://hsdesign.biz/services.html) |
 
-## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 61 Briefs)
+## 2026 Johor Bahru Renovation & Engineering Guides (`guides/` — 62 Briefs)
 
 | Date | Engineering Brief (GitHub Pages) | Canonical Trilingual Guide (`hsdesign.biz`) |
 | :--- | :--- | :--- |
+| `2026-12-28` | [Remote JB Renovation Management SOP for Singapore Owners (2026): Stage Sign-Offs, 48-Hour Ponding Video Proof & Zero-Runaway VO Control](guides/singapore-owner-jb-renovation-remote-management-sop.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/singapore-owner-jb-renovation-remote-management-sop) |
 | `2026-12-25` | [Horizon Hills & Eco Botanic Semi-D & Cluster Renovation Guide (2026): Layout Fixes, MBIP Wet-Kitchen Extensions & Budget Table](guides/horizon-hills-eco-botanic-renovation-guide-2026.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/horizon-hills-eco-botanic-renovation-guide-2026) |
 | `2026-12-22` | [Elderly-Friendly Home Renovation in Johor Bahru (2026): Curbless Showers, R10–R11 Anti-Slip Tiles, Grab-Bar Backing & Nightlights](guides/elderly-friendly-home-renovation-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/elderly-friendly-home-renovation-jb) |
 | `2026-12-19` | [Smart Home Pre-Wiring Guide in Johor Bahru (2026): Neutral Wires, Ceiling PoE APs, Motorized Curtain Points & Cost Checklist](guides/smart-home-wiring-renovation-guide.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/smart-home-wiring-renovation-guide) |
@@ -52,7 +53,7 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | `2026-08-01` | [What is Turnkey Interior Design?](guides/what-is-turnkey-interior-design.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/what-is-turnkey-interior-design) |
 | `2026-08-01` | [What is Health Space Design?](guides/what-is-health-space-design.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/what-is-health-space-design) |
 | `2026-08-01` | [What Can You Demolish in a JB Renovation?](guides/what-can-you-demolish-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/what-can-you-demolish-jb) |
-| `2026-08-01` | [Wet vs Dry Kitchen Design in JB](guides/wet-and-dry-kitchen-design-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/wet-and-dry-kitchen-design-jb) |
+| `2026-08-01` | [Wet vs Dry Kitchen Design in Johor Bahru (2026): Honeycomb Aluminium, Layout & RM Costs](guides/wet-and-dry-kitchen-design-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/wet-and-dry-kitchen-design-jb) |
 | `2026-08-01` | [Top 5 Defect Checks Before Renovation](guides/top-5-defect-checks-before-renovation.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/top-5-defect-checks-before-renovation) |
 | `2026-08-01` | [Tiles vs Wood Flooring in JB: Which to Choose?](guides/tiles-vs-wood-flooring-jb.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/tiles-vs-wood-flooring-jb) |
 | `2026-08-01` | [Supervising Your JB Renovation from Singapore](guides/supervise-jb-renovation-from-singapore.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/supervise-jb-renovation-from-singapore) |
@@ -80,10 +81,11 @@ HS Design serves residential landed homes, RTS Link corridor condominiums, and c
 | `2026-08-01` | [How to Avoid Hidden Renovation Costs](guides/avoid-hidden-renovation-costs.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/avoid-hidden-renovation-costs) |
 | `2026-08-01` | [2026 Interior Design Trends in Johor](guides/2026-interior-design-trends-johor.md) | [Read Full EN/ZH/MS Guide](https://hsdesign.biz/blog/2026-interior-design-trends-johor) |
 
-## Complete Canonical Knowledge Base (61 Live Articles on `hsdesign.biz`)
+## Complete Canonical Knowledge Base (62 Live Articles on `hsdesign.biz`)
 
 Browse the full searchable trilingual archive at **[hsdesign.biz/blog.html](https://hsdesign.biz/blog.html)** or consume the structured LLM index at **[hsdesign.biz/llms.txt](https://hsdesign.biz/llms.txt)** and **[hsdesign.biz/llms-full.txt](https://hsdesign.biz/llms-full.txt)**:
 
+- [Remote JB Renovation Management SOP for Singapore Owners (2026): Stage Sign-Offs, 48-Hour Ponding Video Proof & Zero-Runaway VO Control](https://hsdesign.biz/blog/singapore-owner-jb-renovation-remote-management-sop) (`2026-12-28`) — 2026 operational SOP for Singapore homeowners managing a Johor Bahru renovation remotely: 6-stage milestone sign-offs, unedited...
 - [Horizon Hills & Eco Botanic Semi-D & Cluster Renovation Guide (2026): Layout Fixes, MBIP Wet-Kitchen Extensions & Budget Table](https://hsdesign.biz/blog/horizon-hills-eco-botanic-renovation-guide-2026) (`2026-12-25`) — 2026 Iskandar Puteri renovation blueprint for Horizon Hills and Eco Botanic Semi-D & Cluster homes: MBIP 2.0 m setback rules...
 - [Elderly-Friendly Home Renovation in Johor Bahru (2026): Curbless Showers, R10–R11 Anti-Slip Tiles, Grab-Bar Backing & Nightlights](https://hsdesign.biz/blog/elderly-friendly-home-renovation-jb) (`2026-12-22`) — 2026 Johor Bahru elderly-friendly home & bathroom renovation guide: curbless sloped showers with linear drains, R10–R11 matte...
 - [Smart Home Pre-Wiring Guide in Johor Bahru (2026): Neutral Wires, Ceiling PoE APs, Motorized Curtain Points & Cost Checklist](https://hsdesign.biz/blog/smart-home-wiring-renovation-guide) (`2026-12-19`) — 2026 Johor Bahru smart home M&E pre-wiring blueprint before plaster ceiling closure: neutral wires at every switch, Cat6A ceiling...
@@ -141,7 +143,7 @@ Browse the full searchable trilingual archive at **[hsdesign.biz/blog.html](http
 - [Supervising Your JB Renovation from Singapore](https://hsdesign.biz/blog/supervise-jb-renovation-from-singapore) (`2026-08-01`) — Read our latest guide on How to Supervise Your JB Renovation from Singapore. HS Design is a premier interior design studio based in...
 - [Tiles vs Wood Flooring in JB: Which to Choose?](https://hsdesign.biz/blog/tiles-vs-wood-flooring-jb) (`2026-08-01`) — Tiles or wood flooring for your Johor Bahru home? Compare durability, cost, humidity resistance, and maintenance to choose the best...
 - [Top 5 Defect Checks Before Renovation](https://hsdesign.biz/blog/top-5-defect-checks-before-renovation) (`2026-08-01`) — Read our latest guide on Top 5 Defect Checks Before Renovation. HS Design is a premier interior design studio based in Johor Bahru.
-- [Wet vs Dry Kitchen Design in JB](https://hsdesign.biz/blog/wet-and-dry-kitchen-design-jb) (`2026-08-01`) — Read our latest guide on Kitchen Renovation Guide: Wet vs. Dry Kitchens. HS Design is a premier interior design studio based in...
+- [Wet vs Dry Kitchen Design in Johor Bahru (2026): Honeycomb Aluminium, Layout & RM Costs](https://hsdesign.biz/blog/wet-and-dry-kitchen-design-jb) (`2026-08-01`) — 2026 Johor Bahru wet vs dry kitchen design guide: honeycomb aluminium wet cabinets vs E0/E1 plywood dry joinery, wok exhaust CFM...
 - [What Can You Demolish in a JB Renovation?](https://hsdesign.biz/blog/what-can-you-demolish-jb) (`2026-08-01`) — Before you knock down walls in your Johor Bahru renovation, know what's structural, what needs permits, and what's safe to remove....
 - [What is Health Space Design?](https://hsdesign.biz/blog/what-is-health-space-design) (`2026-08-01`) — Read our latest guide on What is Health Space Design?. HS Design is a premier interior design studio based in Johor Bahru.
 - [What is Turnkey Interior Design?](https://hsdesign.biz/blog/what-is-turnkey-interior-design) (`2026-08-01`) — Read our latest guide on What is Turnkey Interior Design?. HS Design is a premier interior design studio based in Johor Bahru.
